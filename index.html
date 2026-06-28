@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willow Creek</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo 2.png" alt="logo">
+
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <a class="navbar-brand text-uppercase" href="index.html">Inicio
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="myMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a href="#servicios" id="navLink">Servicios</a></li>
+                        <li class="nav-item"></li><a href="#sobrenosotros" id="navLink">Sobre nosotros</a></li>
+                        <li class="nav-item"></li><a href="#resenas" id="navLink">Reseñas</a></li>
+                        <li class="nav-item"></li><a href="#contacto" id="navLink">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="mb-lg-4 mb-sm-3">
+            <h1 class="text-uppercase text-center">Welcome</h1>
+            <p>Más de 30 años enseñando Inglés, brindando servicios de traducción profesional. <br>Clases personalizadas, dinámicas y motivadoras. Modalidad online.</p>
+
+            <section class="container-fluid mb-lg-3" id="servicios">
+                <h2 class="text-uppercase text-center">Nuestros servicios</h2>
+                <div class="row justify-content-evenly">
+                    <div class="mb-2 col-lg-4 col-sm-8 text-center">
+                        <h3 class="fw-semibold">Bureau de Traducciones <span style="opacity:.6;">/ Translation Bureau</span></h3>
+                        <p>Traducciones inglés-español / español-inglés de carácter literario: ficción, periodismo, literatura y más.</p>
+                        <p><span style="opacity:.6;">Spanish - English / English - Spanish translations in the literary field: fiction, journalism, literature and more.</span></p>
+                        <button data-bs-toggle="modal" data-bs-target="#modalTraducciones" class="btn btn-sm mb-lg-3" id="button1">Pedir un presupuesto <br><span style="opacity:.6;">Request a quote</span></button>
+                    </div>
+
+                    <div class="mb-2 col-lg-4 col-sm-8 text-center">
+                        <h3 class="fw-semibold">Cursos de Inglés</h3>
+                        <p>Cursos regulares para (pre) adolescentes y adultos, preparación para exámenes de Cambridge (FCE, CAE, CPE), inglés técnico (gastronomía, hotelería y turismo, marketing, arquitectura, periodismo, política y relaciones internacionales y más)</p>
+                        <p>Todos los cursos se dictan por Zoom.</p>
+                        <button data-bs-toggle="modal" data-bs-target="#modalCursos" class="btn btn-sm mb-lg-3" id="button1">Consultas sobre los cursos</button>
+                    </div>         
+                </div>
+            </section>
+        </section>
+        <section class="container-fluid mb-lg-4 mb-sm-3">
+            <section id="List">
+                <h2 class="text-uppercase text-center" id="sobrenosotros">Trayectoria y excelencia</h2>
+                    <div class="row justify-content-between align-content-between">
+                        <div class="mb-2 mb-md-3 col-md-5 col-lg-3 text-center">30 años de experiencia</div>
+                        <div class="mb-2 mb-md-3 col-md-5 col-lg-3 text-center">+2000 alumnos formados</div>
+                        <div class="mb-2 mb-md-3 col-md-5 col-lg-3 text-center">Preparación exámenes de Cambridge</div>
+                        <div class="mb-2 mb-md-3 col-md-5 col-lg-3 text-center">Seguimiento personalizado</div>
+                    </div>
+            </section>
+
+            <section>
+                <div class="row">
+                    <div class="mb-5 col-lg-3 text-center"> 
+                        <img class="rounded img-fluid" src="images/image 1.jpg" alt="Image 1"></a>
+                    </div>
+                    <div class="mb-5 col-lg-3 text-center">
+                        <img class="rounded img-fluid" src="images/image 2.jpg" alt="Image 2"></a>
+                    </div>
+                    <div class="mb-5 col-lg-3 text-center">
+                        <img class="rounded img-fluid" src="images/image 3.jpg" alt="Image 3"></a>
+                    </div>
+                    <div class="mb-5 col-lg-3 text-center">
+                        <img class="rounded img-fluid" src="images/image 4.jpg" alt="Image 4"></a>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalTraducciones" tabindex="-1" >
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-md-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="titleTraducciones">Pedir presupuesto <span style="opacity:.6;">/ Request a quote</span></h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="textoTraducciones">Dejá tus datos y contame qué tipo de traducción necesitas.<span style="opacity:.6;"> / Leave your contact info and let me know what kind of translation you're looking for.</span></p>
+                    <form action="code.php" method="post" class="needs-validation" novalidate id="formTraducciones">
+                        <div>
+                            <label class="form-label" for="userNameTrad">Nombre <span style="opacity:.6;">/ Name</span></label>
+                            <input class="form-control form-control-sm" type="text" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+" placeholder="Juan Perez" id="userNameTrad" name="nombre">
+        
+                            <div class="valid-feedback">El nombre es válido.</div>
+                            <div class="invalid-feedback">El nombre ingresado no es válido. <span style="opacity:.6;">/ The name is not valid.</span></div>
+                        </div>
+        
+                        <div class="position-relative mt-3">
+                            <label for="userEmailTrad" class="form-label">Email</label>
+                            <input class="form-control form-control-sm" type="email" required placeholder="juan@mimail.com" id="userEmailTrad" name="email">
+        
+                            <div class="valid-feedback">El mail es válido.</div>
+                            <div class="invalid-feedback">El mail ingresado no es válido. <span style="opacity:.6;">/ The email is not valid.</span></div>
+                        </div>
+        
+                        <div class="mt-3">
+                            <label for="tipoTrad">¿Qué tipo de traducción necesitás? <span style="opacity:.6;">/ What type of translation do you need?</span></label>
+                            <select class="form-select form-select-sm" id="tipoTrad" name="tipo" required>
+                                <option value="">Seleccione una opción <span style="opacity:.6;">/ Select an option </span></option>
+                                <option value="ingles-espanol">Inglés a español <span style="opacity:.6;">/ English to Spanish</span></option>
+                                <option value="espanol-ingles">Español a inglés <span style="opacity:.6;">/ Spanish to English</span></option>
+                            </select>
+                            <div class="invalid-feedback">Por favor seleccione una opción. <span style="opacity:.6;">/ Please select an option.</span></div>
+                        </div>
+
+                        <div class="mt-3">
+                            <label class="form-label" for="commentTrad">Comentarios <span style="opacity:.6;">/ Comments</span></label>
+                            <textarea class="form-control" id="commentTrad" name="mensaje"></textarea>
+                        </div>
+        
+                        <button class="mt-4 btn btn-info" id="button2" type="submit">Enviar <span style="opacity:.6;">/ Submit</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalCursos" tabindex="-1" >
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-md-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="titleCursos">Consultas sobre los cursos</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="textoCursos">Dejá tus datos y seleccioná sobre qué te gustaría saber más.</p>
+                    <form action="code.php" method="post" class="needs-validation" novalidate id="formCursos">
+                        <div>
+                            <label class="form-label" for="userNameCurso">Nombre</label>
+                            <input class="form-control form-control-sm" type="text" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+" placeholder="Juan Perez" id="userNameCurso" name="nombre">
+        
+                            <div class="valid-feedback">El nombre es válido.</div>
+                            <div class="invalid-feedback">El nombre ingresado no es válido.</div>
+                        </div>
+        
+                        <div class="position-relative mt-3">
+                            <label for="userEmailCurso" class="form-label">Email</label>
+                            <input class="form-control form-control-sm" type="email" required placeholder="juan@mimail.com" id="userEmailCurso" name="email">
+        
+                            <div class="valid-feedback">El mail es válido.</div>
+                            <div class="invalid-feedback">El mail ingresado no es válido. Por favor verifique el formato.</div>
+                        </div>
+
+                        <div class="mt-3">
+                            <label class="form-label" for="userAgeCurso">Edad del alumno</label>
+                            <input class="form-control form-control-sm" type="number" id="userAgeCurso" required min="1" max="100" name="edad">
+        
+                            <div class="valid-feedback">La edad es válida.</div>
+                            <div class="invalid-feedback">El valor ingresado no es válido. Por favor ingrese un número entre el 1 y el 100.</div>
+                        </div>
+        
+                        <div class="mt-3">
+                            <label for="temaCurso">¿Sobre qué tema te gustaría recibir información?</label>
+                            <select class="form-select form-select-sm" id="temaCurso" name="tipo" required>
+                                <option value="">Seleccioná una opción</option>
+                                <option value="regulares">Cursos regulares</option>
+                                <option value="cambridge">Exámenes de Cambridge</option>
+                                <option value="tecnico">Inglés técnico</option>
+                            </select>
+                            <div class="invalid-feedback">Por favor seleccione una opción.</div>
+                        </div>
+
+                        <div class="mt-3">
+                            <label class="form-label" for="commentCurso">Comentarios</label>
+                            <textarea class="form-control" id="commentCurso" name="mensaje"></textarea>
+                        </div>
+        
+                        <button class="mt-4 btn btn-info" id="button2" type="submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="reviews container my-3 mb-5">
+
+        <h2 class="text-center text-uppercase mb-4" id="resenas">Lo que opinan nuestros alumnos</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Aprobé el First gracias a las clases. Súper claras y dinámicas."</p>
+                    <h6>— Camila R.</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Excelente atención y seguimiento personalizado."</p>
+                    <h6>— Martín L.</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Muy recomendable. Clases online súper cómodas."</p>
+                    <h6>— Laura G.</h6>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h5 class="text-uppercase" id="contacto">Contacto</h5>
+        <p> Instagram: <a href="https://www.instagram.com/willowcreeklanguage?igsh=MjgxdXNlMXlhbGll" target="_blank" id="Link">@willowcreeklanguage</a></p>
+        <p> Email: <a href="mailto:willowcreeklanguageschool3@gmail.com?subject=Consulta%20desde%20la%20web&body=Hola,%20quisiera%20consultar%20por..." id="Link"> willowcreeklanguageschool3@gmail.com</a></p>
+        <p> Whatsapp: <a href="https://wa.me/5491169950028" target="_blank" id="Link"> +54 9 11 6995-0028</a></p>
+        <a href="https://wa.me/5491169950028" class="wsp" target="_blank">💬</a>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+        <script>
+                lightbox.option({
+                    'wrapAround': true,
+                    'albumLabel': "Imagen %1 de %2" })
+        </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+(function () {
+    emailjs.init({
+        publicKey: "zDDB_Z-DjPlTfrMAZ",
+    });
+})();
+</script>
+
+<script src="js/code.js"></script>
+
+</body>
+</html>
